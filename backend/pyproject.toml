@@ -1,0 +1,44 @@
+[project]
+name = "al-falaah-backend"
+version = "1.0.0"
+description = "FastAPI backend for the Al-Falaah masjid companion app"
+requires-python = ">=3.12"
+# Exact versions: these are the ones the test suite was run against. Change a
+# version only together with a full test run.
+dependencies = [
+    "fastapi==0.165.0",
+    "uvicorn[standard]==0.55.0",
+    "pydantic==2.14.4",
+    "pydantic-settings==2.16.3",
+    "sqlalchemy==2.1.9",
+    "psycopg[binary]==3.3.9",
+    "pyjwt[crypto]==2.15.1",
+    "httpx==0.29.0",
+    "hijridate==2.6.0",
+    "tzdata==2026.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+    "ruff==0.17.6",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["B008"]

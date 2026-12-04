@@ -1,0 +1,12 @@
+{
+  "name": "al-falaah-database",
+  "private": true,
+  "type": "module",
+  "description": "SQL migrations for Al-Falaah and tests that run them on a real PostgreSQL engine (PGlite).",
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1"
+  }
+}

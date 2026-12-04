@@ -1,0 +1,15 @@
+---
+description: Security, authorization, secrets, and privacy rules
+alwaysApply: true
+---
+
+- Authenticate admins with Supabase Auth or an approved equivalent.
+- Enforce admin authorization on the backend for every write.
+- An app PIN is only an additional lock, never the only security control.
+- Never ship Supabase service-role keys, APNs private keys, or backend secrets in the app.
+- Enable and test RLS on exposed tables.
+- Scope admin permissions by masjid and role.
+- Audit every administrative mutation and publish action.
+- Validate all inputs server-side.
+- Keep ordinary worshipper preferences local where possible.
+- Do not collect continuous location or sensitive religious activity analytics.

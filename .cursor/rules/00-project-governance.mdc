@@ -1,0 +1,15 @@
+---
+description: Core project governance and product scope for Al-Falaah
+alwaysApply: true
+---
+
+# Al-Falaah project rules
+
+- Treat `BRD.md`, `PRD.md`, `TECHNICAL_ARCHITECTURE.md`, `IOS_PLATFORM_REQUIREMENTS.md`, `DATA_MODEL.md`, `API_CONTRACT.md`, `SECURITY_AND_PRIVACY.md`, and `QA_AND_ACCEPTANCE.md` as project source documents.
+- This is a single-masjid Mumbai product for v1.
+- Committee members manually enter and publish all official prayer timings.
+- Never invent production prayer timings or imply sample data is official.
+- Work milestone by milestone. Do not generate the entire product in one pass.
+- Inspect before editing. Preserve existing user work. Avoid unrelated rewrites.
+- Do not claim tests/builds passed unless they were actually run.
+- Raise business/religious ambiguities instead of inventing policy.

@@ -1,0 +1,18 @@
+---
+description: Mandatory iOS-first product and engineering constraints
+alwaysApply: true
+---
+
+# iOS-first is non-negotiable
+
+- The primary target is iOS on iPhone. Design, implement, and test for iOS first.
+- This is not an Android-first app and Android is not in v1 scope.
+- Follow current Apple Human Interface Guidelines and native iOS conventions.
+- Do not use Android Material Design as the design reference.
+- Do not compromise iOS UX or behavior for hypothetical Android compatibility.
+- React Native/Expo does not remove the need to understand iOS lifecycle, permissions, audio sessions, notifications, sensors, safe areas, accessibility, and signing.
+- Use EAS cloud builds for iOS compilation from Windows. Windows cannot run the iOS Simulator locally.
+- Verify native features on a physical iPhone.
+- Never promise guaranteed scheduled full-length Azaan auto-start from a suspended/terminated app. Validate Apple-supported behavior and provide an honest fallback.
+- Do not depend on continuous background JavaScript timers.
+- Handle notification permission denied, location permission denied, and unavailable sensors.

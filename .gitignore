@@ -1,0 +1,31 @@
+# Secrets. Real environment files and signing keys are never committed.
+# The .env.example files are the committed templates.
+.env
+.env.*
+!.env.example
+*.p8
+*.p12
+*.pem
+*.key
+*.jks
+*.mobileprovision
+
+# Dependencies
+node_modules/
+.venv/
+
+# Caches and build output
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.expo/
+dist/
+web-build/
+*.tsbuildinfo
+*.egg-info/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini

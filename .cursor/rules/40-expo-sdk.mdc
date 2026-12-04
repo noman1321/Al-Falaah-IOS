@@ -1,0 +1,17 @@
+---
+description: Expo SDK usage rules for the iOS app in apps/ios
+alwaysApply: true
+---
+
+# Expo SDK rules (apps/ios)
+
+The app uses Expo SDK 58, React Native 0.88, and Expo Router with native tabs. Expo ships breaking changes every SDK release, so APIs remembered from older SDKs are often renamed or removed.
+
+- Before writing code that touches an Expo, EAS, or React Native API, read the `expo` major version in `apps/ios/package.json` and fetch the matching docs: `https://docs.expo.dev/versions/v<major>.0.0/`.
+- For anything else, use the index at `https://docs.expo.dev/llms.txt` and follow its links. Append `.md` to a docs URL to get Markdown.
+- Install packages with `npx expo install <package>` so versions match the SDK. On Windows, pass dev flags as `"--" --dev`.
+- Routes live in `apps/ios/src/app/`. Keep components, hooks, domain logic, and services outside that folder.
+- Tabs use `NativeTabs` from `expo-router/native-tabs`. Each tab is a folder with its own `Stack` layout.
+- Never create or edit `ios/` or `android/` native folders by hand. Configure native behavior in `app.json` and config plugins.
+- Expo Go only includes its bundled native modules. Native features need a development build from EAS.
+- Run from `apps/ios` before declaring a task done: `npx tsc --noEmit`, `npx expo lint`, `npm test`.

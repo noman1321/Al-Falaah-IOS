@@ -1,0 +1,16 @@
+---
+description: Architecture, implementation quality, and testing standards
+alwaysApply: true
+---
+
+- Use React Native, Expo, and TypeScript unless an approved architecture decision changes this.
+- Use FastAPI for backend business operations and Supabase PostgreSQL/Auth.
+- Keep UI, domain logic, data access, and native capability code separated.
+- Use TypeScript strict mode and typed API contracts.
+- Centralize next-Jama'at and countdown logic and test edge cases.
+- Use Asia/Kolkata for masjid timetable interpretation.
+- Include loading, empty, error, offline, stale, and permission-denied states.
+- Use Expo-compatible package installation and verify SDK compatibility.
+- Add tests for domain logic and backend authorization.
+- Run and report actual checks after each coherent change.
+- Do not leave fake controls or unlabelled placeholder behavior.
